@@ -1,4 +1,9 @@
+
+
 # Maze Solver Beginning AI
+
+[View demo video](https://github.com/user-attachments/assets/2c9db23f-c9e9-421b-a321-5546ea4a5670)
+
 
 Đồ án web minh hoạ các thuật toán tìm đường trong mê cung (BFS, DFS, Dijkstra, A\*, Flood Fill) và có thêm phần demo Minimax (tic-tac-toe).
 
